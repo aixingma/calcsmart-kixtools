@@ -15,17 +15,17 @@
 
 | 工具 | 链接 |
 |------|------|
-| 灵算阁 AI算命 | [fortune-tools](http://calc.kixtools.com/) |
-| MysticFate 塔罗占卜 | [mysticfate](http://calc.kixtools.com/) |
-| 心理测试 | [psychetest](http://calc.kixtools.com/) |
-| 智算计算器 | [calcsmart](http://calc.kixtools.com/) |
-| 开发者工具 | [devtoolbox](http://calc.kixtools.com/) |
-| 健康计算器 | [healthcalc](http://calc.kixtools.com/) |
-| 单位换算 | [unitswitch](http://calc.kixtools.com/) |
-| 日期计算 | [datecalc](http://calc.kixtools.com/) |
-| 2048游戏 | [merge-2048](http://calc.kixtools.com/) |
-| 周公解梦 | [dreamoracle](http://calc.kixtools.com/) |
+| 灵算阁 AI算命 | [fortune-tools](https://kixtools.com/) |
+| MysticFate 塔罗占卜 | [mysticfate](https://kixtools.com/) |
+| 心理测试 | [psychetest](https://kixtools.com/) |
+| 智算计算器 | [calcsmart](https://kixtools.com/) |
+| 开发者工具 | [devtoolbox](https://kixtools.com/) |
+| 健康计算器 | [healthcalc](https://kixtools.com/) |
+| 单位换算 | [unitswitch](https://kixtools.com/) |
+| 日期计算 | [datecalc](https://kixtools.com/) |
+| 2048游戏 | [merge-2048](https://kixtools.com/) |
+| 周公解梦 | [dreamoracle](https://kixtools.com/) |
 
 ---
 
-*Built with ❤️ | [More Tools](https://rorojiao.github.io/fortune-tools/)*
+*Built with ❤️ | [More Tools](https://kixtools.com/)*
